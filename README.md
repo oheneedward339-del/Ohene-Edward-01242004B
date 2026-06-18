@@ -1,2 +1,2 @@
-# Ohene-Edward-01242004B
+# BEE-208-Introduction-to-C++-Programming 
 C++ Assignment1
